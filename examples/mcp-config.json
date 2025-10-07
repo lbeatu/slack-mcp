@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "slack-mcp": {
+      "command": "node",
+      "args": ["/path/to/your/mcp-slack/build/index.js"],
+      "env": {
+        "SLACK_TOKEN": "xoxb-your-bot-token-here",
+        "SLACK_TEAM_ID": "T1234567890"
+      }
+    }
+  }
+}
